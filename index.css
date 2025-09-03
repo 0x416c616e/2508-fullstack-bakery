@@ -1,0 +1,93 @@
+/* Text properties, such as family, color, or size, have been changed. */
+
+body {
+  background-color: rgb(80, 13, 80);
+}
+
+* {
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+.brand {
+  font-size: 2.5rem;
+  font-weight: bolder;
+  margin-bottom: 3vh;
+  margin-top: 3vh;
+}
+
+header {
+  flex-direction: row;
+  display: flex;
+  flex-wrap: wrap;
+  margin-left: 5vw;
+  margin-right: 5vw;
+  margin-top: 2vh;
+}
+
+nav {
+  margin-left: auto;
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #990099;
+  border-radius: 0.5rem;
+  gap: 2rem;
+  align-items: center;
+}
+
+nav > a {
+  text-decoration: none;
+  font-size: 1.2lh;
+  border-radius: 0.5rem;
+  margin: 1ch;
+  padding: 0.5em;
+  font-weight: bold;
+}
+
+nav > a:hover,
+nav > a:active {
+  background-color: rgb(107, 3, 107);
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+aside {
+  display: flex;
+  width: 5rem;
+}
+
+aside > ul {
+  display: flex;
+  list-style-type: none;
+  gap: 2ch;
+  flex-direction: column-reverse;
+  padding-left: 1ch;
+}
+
+aside > ul > li {
+  font-size: large;
+  background-color: #990099;
+  border-radius: 0.5rem;
+  padding: 1.5ch;
+}
+
+article {
+  width: 80%;
+  margin-left: auto;
+}
+
+.testimonial {
+  background-color: #990099;
+  font-style: italic;
+  padding: 1rem;
+  padding-bottom: 1rem;
+  border-radius: 0.5rem;
+}
+
+footer {
+  background-color: black;
+  text-align: center;
+}
